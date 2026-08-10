@@ -1,0 +1,9 @@
+# valid
+*.md   @mscisg-test-org/w4probe-team
+# unknown owner (unresolvable)
+docs/  @mscisg-test-org/nonexistent-team-zz9
+# malformed: owner without @
+src/   plainword
+# last-match + negation
+/src/**            @mscisg-test
+/src/vendor/**     @mscisg-test-org/w4probe-team
